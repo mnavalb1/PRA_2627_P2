@@ -14,3 +14,7 @@ bin/testHashTable: testHashTable.cpp Dict.h HashTable.h TableEntry.h
 bin/testBSTree: testBSTree.cpp BSTree.h BSNode.h
 	mkdir -p bin
 	g++ -o bin/testBSTree testBSTree.cpp
+
+bin/testBSTreeDict: testBSTreeDict.cpp Dict.h BSTreeDict.h BSTree.h BSNode.h TableEntry.h
+	mkdir -p bin
+	g++ -o bin/testBSTreeDict testBSTreeDict.cpp
